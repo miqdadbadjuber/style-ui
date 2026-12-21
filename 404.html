@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +11,7 @@
       const isMobileOrTablet = window.innerWidth <= 1024;
       const deviceKey = isMobileOrTablet ? 'style_ui_theme_mobile' : 'style_ui_theme_desktop';
       const savedTheme = localStorage.getItem(deviceKey);
-      const theme = savedTheme || (isMobileOrTablet ? 'light' : 'dark');
+      const theme = savedTheme || 'light';
       document.documentElement.setAttribute('data-theme', theme);
       if (theme === 'dark') {
         document.documentElement.classList.add('dark');

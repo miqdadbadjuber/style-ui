@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +11,7 @@
       const isMobileOrTablet = window.innerWidth <= 1024;
       const deviceKey = isMobileOrTablet ? 'style_ui_theme_mobile' : 'style_ui_theme_desktop';
       const savedTheme = localStorage.getItem(deviceKey);
-      const theme = savedTheme || (isMobileOrTablet ? 'light' : 'dark');
+      const theme = savedTheme || 'light';
       document.documentElement.setAttribute('data-theme', theme);
       if (theme === 'dark') {
         document.documentElement.classList.add('dark');
@@ -775,7 +775,7 @@
       </a>
       <div class="subpage-right-cluster">
         <button class="subpage-theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme">
-          <span class="subpage-theme-icon sun-icon" title="Light mode">
+          <span class="subpage-theme-icon sun-icon active" title="Light mode">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="5"></circle>
               <line x1="12" y1="1" x2="12" y2="3"></line>
@@ -788,7 +788,7 @@
               <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
             </svg>
           </span>
-          <span class="subpage-theme-icon moon-icon active" title="Dark mode">
+          <span class="subpage-theme-icon moon-icon" title="Dark mode">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
             </svg>

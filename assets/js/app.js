@@ -28,10 +28,10 @@
       if (savedTheme) {
         activeTheme = savedTheme;
       } else if (!activeTheme) {
-        activeTheme = isMobileOrTablet ? 'light' : 'dark';
+        activeTheme = 'light';
       }
     } catch (e) {
-      if (!activeTheme) activeTheme = isMobileOrTablet ? 'light' : 'dark';
+      if (!activeTheme) activeTheme = 'light';
     }
 
     document.documentElement.setAttribute('data-theme', activeTheme);
@@ -39,7 +39,7 @@
 
     themeToggles.forEach((btn) => {
       btn.addEventListener('click', function () {
-        const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+        const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
         const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
 
         document.documentElement.setAttribute('data-theme', nextTheme);
